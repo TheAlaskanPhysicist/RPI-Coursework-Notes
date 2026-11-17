@@ -1,0 +1,16 @@
+
+{
+    "name": "obsidian-quick-accent",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "build": "esbuild main.ts --bundle --platform=browser --format=cjs --target=es2021 --external:obsidian --external:electron --external:@codemirror/autocomplete --external:@codemirror/collab --external:@codemirror/commands --external:@codemirror/language --external:@codemirror/lint --external:@codemirror/search --external:@codemirror/state --external:@codemirror/view --external:@lezer/common --external:@lezer/highlight --external:@lezer/lr --outfile=main.js"
+    },
+    "devDependencies": {
+        "@codemirror/state": "^6.5.2",
+        "@codemirror/view": "^6.36.5",
+        "esbuild": "^0.24.0",
+        "obsidian": "^1.7.2",
+        "typescript": "^5.7.2"
+    }
+}

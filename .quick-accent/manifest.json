@@ -1,0 +1,10 @@
+
+{
+    "id": "obsidian-quick-accent",
+    "name": "Greek Quick Accent",
+    "version": "1.0.0",
+    "minAppVersion": "1.5.0",
+    "description": "Quickly convert Latin letters into Greek LaTeX commands using arrow keys inside math.",
+    "author": "Stanley Goodwin",
+    "isDesktopOnly": true
+}

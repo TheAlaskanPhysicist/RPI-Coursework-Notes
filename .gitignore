@@ -1,0 +1,4 @@
+.obsidian/plugins/**
+.quick-accent/node_modules/**
+.quick-accent/main.js
+.quick-accent/package-lock.json

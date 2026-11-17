@@ -56,6 +56,21 @@
 
 
 
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 	// Formatting: Fractions
 	{
@@ -69,6 +84,325 @@
 
 	
 	
+
+	// **************************************************
+	//		CHARACTER SELECTION
+	// **************************************************
+	// Font Selection (Latin Characters)
+	{ triggerKey: "Ctrl-ArrowRight", options: "rm", priority: 1, trigger: "([a-zA-Z])$", replacement: "\\mathrm{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowRight", options: "rm", priority: 5, trigger: "\\\\mathrm\{([a-zA-Z])\}$", replacement: "\\mathbf{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowRight", options: "rm", priority: 5, trigger: "\\\\mathbf\{([a-zA-Z])\}$", replacement: "\\mathbb{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowRight", options: "rm", priority: 5, trigger: "\\\\mathbb\{([a-zA-Z])\}$", replacement: "\\mathcal{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowRight", options: "rm", priority: 5, trigger: "\\\\mathcal\{([a-zA-Z])\}$", replacement: "\\mathscr{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowRight", options: "rm", priority: 5, trigger: "\\\\mathscr\{([a-zA-Z])\}$", replacement: "\\mathfrak{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowRight", options: "rm", priority: 5, trigger: "\\\\mathfrak\{([a-zA-Z])\}$", replacement: "[[0]]" },
+	{ triggerKey: "Ctrl-ArrowLeft", options: "rm", priority: 1, trigger: "\\\\mathrm\{([a-zA-Z])\}$", replacement: "[[0]]" },
+	{ triggerKey: "Ctrl-ArrowLeft", options: "rm", priority: 5, trigger: "\\\\mathbf\{([a-zA-Z])\}$", replacement: "\\mathrm{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowLeft", options: "rm", priority: 5, trigger: "\\\\mathbb\{([a-zA-Z])\}$", replacement: "\\mathbf{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowLeft", options: "rm", priority: 5, trigger: "\\\\mathcal\{([a-zA-Z])\}$", replacement: "\\mathbb{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowLeft", options: "rm", priority: 5, trigger: "\\\\mathscr\{([a-zA-Z])\}$", replacement: "\\mathcal{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowLeft", options: "rm", priority: 5, trigger: "\\\\mathfrak\{([a-zA-Z])\}$", replacement: "\\mathscr{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowLeft", options: "rm", priority: 5, trigger: "([a-zA-Z])$", replacement: "\\mathfrak{[[0]]}" },
+
+	// Font Selection (Non-Latin Characters, TODO FIX THIS)
+	{ triggerKey: "Ctrl-ArrowRight", options: "rm", priority: 10, trigger: "(\\\\${BOLDABLE_SYMBOL})$", replacement: "\\boldsymbol{[[0]]}" },
+	{ triggerKey: "Ctrl-ArrowLeft", options: "rm", priority: 10, trigger: "\\boldsymbol\\{\\\\(${BOLDABLE_SYMBOL})\\}$", replacement: "[[0]]" },
+	
+
+	// A
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "a", replacement: "\\alpha" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\alpha", replacement: "A" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "A", replacement: "\\aleph" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\aleph", replacement: "a" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "a", replacement: "\\aleph" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\aleph", replacement: "A" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "A", replacement: "\\alpha" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\alpha", replacement: "a" },
+
+	// B
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "b", replacement: "\\beta" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\beta", replacement: "B" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "B", replacement: "\\beth" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\beth", replacement: "b" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "b", replacement: "\\beth" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\beth", replacement: "B" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "B", replacement: "\\beta" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\beta", replacement: "b" },
+
+	// C
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "c", replacement: "\\chi" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\chi", replacement: "C" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "C", replacement: "c" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "c", replacement: "C" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "C", replacement: "\\chi" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\chi", replacement: "c" },
+
+	// D
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "d", replacement: "\\delta" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\delta", replacement: "D" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "D", replacement: "\\Delta" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Delta", replacement: "\\varDelta" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varDelta", replacement: "\\partial" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\partial", replacement: "\\daleth" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "d", replacement: "\\daleth" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "\\daleth", replacement: "\\partial" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\partial", replacement: "\\varDelta" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varDelta", replacement: "\\Delta" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Delta", replacement: "D" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "D", replacement: "\\delta" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\delta", replacement: "d" },
+
+	// E
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "e", replacement: "\\epsilon" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\epsilon", replacement: "\\varepsilon" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varepsilon", replacement: "E" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "E", replacement: "e" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "e", replacement: "E" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "E", replacement: "\\varepsilon" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varepsilon", replacement: "\\epsilon" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\epsilon", replacement: "e" },
+
+	// F
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "f", replacement: "\\phi" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\phi", replacement: "\\varphi" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varphi", replacement: "F" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "F", replacement: "\\Phi" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Phi", replacement: "\\varPhi" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varPhi", replacement: "f" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "f", replacement: "\\varPhi" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varPhi", replacement: "\\Phi" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Phi", replacement: "F" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "F", replacement: "\\varphi" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varphi", replacement: "\\phi" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\phi", replacement: "f" },
+
+    // G
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "g", replacement: "\\gamma" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\gamma", replacement: "G" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "G", replacement: "\\Gamma" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Gamma", replacement: "\\varGamma" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varGamma", replacement: "\\gimel" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\gimel", replacement: "g" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "g", replacement: "\\gimel" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\gimel", replacement: "\\varGamma" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varGamma", replacement: "\\Gamma" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Gamma", replacement: "G" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "G", replacement: "\\gamma" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\gamma", replacement: "g" },
+
+    // H
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "h", replacement: "\\eta" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\eta", replacement: "\\hbar" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\hbar", replacement: "\\hslash" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\hslash", replacement: "H" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "H", replacement: "h" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "h", replacement: "H" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "H", replacement: "\\hslash" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\hslash", replacement: "\\hbar" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\hbar", replacement: "\\eta" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\eta", replacement: "h" },
+
+    // I
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "i", replacement: "\\iota" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\iota", replacement: "\\imath" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\imath", replacement: "I" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "I", replacement: "\\Im" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Im", replacement: "i" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "i", replacement: "\\Im" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Im", replacement: "I" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "I", replacement: "\\imath" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\imath", replacement: "\\iota" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\iota", replacement: "i" },
+
+    // J
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "j", replacement: "\\jmath" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\jmath", replacement: "J" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "J", replacement: "j" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "j", replacement: "J" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "J", replacement: "\\jmath" },
+	{ triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\imath", replacement: "i" },
+
+    // K
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "k", replacement: "\\kappa" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\kappa", replacement: "\\varkappa" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varkappa", replacement: "K" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "K", replacement: "k" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "k", replacement: "K" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "K", replacement: "\\varkappa" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varkappa", replacement: "\\kappa" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\kappa", replacement: "k" },
+
+    // L
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "l", replacement: "\\lambda" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\lambda", replacement: "\\ell" },
+	{ triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\ell", replacement: "L" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "L", replacement: "\\Lambda" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Lambda", replacement: "\\varLambda" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varLambda", replacement: "l" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "l", replacement: "\\varLambda" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varLambda", replacement: "\\Lambda" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Lambda", replacement: "L" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "L", replacement: "\\ell" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\ell", replacement: "\\lambda" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\lambda", replacement: "l" },
+
+    // M
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "m", replacement: "\\mu" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\mu", replacement: "M" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "M", replacement: "\\mho" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\mho", replacement: "m" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\mho", replacement: "M" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "M", replacement: "\\mu" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\mu", replacement: "m" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "m", replacement: "\\mho" },
+
+    // N
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "n", replacement: "\\nu" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\nu", replacement: "N" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "N", replacement: "\\nabla" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\nabla", replacement: "n" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\nabla", replacement: "N" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "N", replacement: "\\nu" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\nu", replacement: "n" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "n", replacement: "\\nabla" },
+
+    // O
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "o", replacement: "\\omicron" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\omicron", replacement: "O" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "O", replacement: "\\partial" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\partial", replacement: "O" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "O", replacement: "\\omicron" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\omicron", replacement: "o" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "o", replacement: "\\partial" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\partial", replacement: "o" },
+
+    // P
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "p", replacement: "\\pi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\pi", replacement: "\\varpi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varpi", replacement: "P" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "P", replacement: "\\Pi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Pi", replacement: "\\varPi" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varPi", replacement: "\\Pi" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Pi", replacement: "P" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "P", replacement: "\\varpi" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varpi", replacement: "\\pi" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\pi", replacement: "p" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "p", replacement: "\\varPi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varPi", replacement: "p" },
+
+    // Q
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "q", replacement: "\\theta" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\theta", replacement: "\\vartheta" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\vartheta", replacement: "Q" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "Q", replacement: "\\Theta" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Theta", replacement: "\\varTheta" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varTheta", replacement: "\\digamma" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\digamma", replacement: "\\varTheta" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varTheta", replacement: "\\Theta" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Theta", replacement: "Q" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "Q", replacement: "\\vartheta" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\vartheta", replacement: "\\theta" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\theta", replacement: "q" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "q", replacement: "\\digamma" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\digamma", replacement: "q" },
+
+    // R
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "r", replacement: "\\rho" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\rho", replacement: "\\varrho" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varrho", replacement: "R" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "R", replacement: "\\Re" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Re", replacement: "R" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "R", replacement: "\\varrho" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varrho", replacement: "\\rho" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\rho", replacement: "r" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "r", replacement: "\\Re" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Re", replacement: "r" },
+
+    // S
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "s", replacement: "\\sigma" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\sigma", replacement: "\\varsigma" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varsigma", replacement: "S" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "S", replacement: "\\Sigma" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Sigma", replacement: "\\varSigma" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varSigma", replacement: "\\Sigma" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Sigma", replacement: "S" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "S", replacement: "\\varsigma" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varsigma", replacement: "\\sigma" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\sigma", replacement: "s" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "s", replacement: "\\varSigma" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varSigma", replacement: "s" },
+
+    // T
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "t", replacement: "\\tau" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\tau", replacement: "T" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "T", replacement: "\\tau" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\tau", replacement: "t" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "t", replacement: "T" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "T", replacement: "t" },
+
+    // U
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "u", replacement: "\\upsilon" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\upsilon", replacement: "U" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "U", replacement: "\\Upsilon" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Upsilon", replacement: "\\varUpsilon" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varUpsilon", replacement: "\\Upsilon" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Upsilon", replacement: "U" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "U", replacement: "\\upsilon" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\upsilon", replacement: "u" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "u", replacement: "\\varUpsilon" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varUpsilon", replacement: "u" },
+
+    // W
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "w", replacement: "\\omega" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\omega", replacement: "W" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "W", replacement: "\\Omega" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Omega", replacement: "\\varOmega" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varOmega", replacement: "\\wp" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\wp", replacement: "\\varOmega" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varOmega", replacement: "\\Omega" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Omega", replacement: "W" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "W", replacement: "\\omega" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\omega", replacement: "w" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "w", replacement: "\\wp" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\wp", replacement: "w" },
+
+    // X
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "x", replacement: "\\xi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\xi", replacement: "X" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "X", replacement: "\\Xi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Xi", replacement: "\\varXi" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varXi", replacement: "\\Xi" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Xi", replacement: "X" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "X", replacement: "\\xi" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\xi", replacement: "x" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "x", replacement: "\\varXi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varXi", replacement: "x" },
+
+    // Y
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "y", replacement: "\\psi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\psi", replacement: "Y" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "Y", replacement: "\\Psi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Psi", replacement: "\\varPsi" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varPsi", replacement: "\\Psi" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Psi", replacement: "Y" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "Y", replacement: "\\psi" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\psi", replacement: "y" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "y", replacement: "\\varPsi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varPsi", replacement: "y" },
+
+    // Z
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "z", replacement: "\\zeta" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\zeta", replacement: "Z" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "Z", replacement: "\\zeta" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\zeta", replacement: "z" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "z", replacement: "Z" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "Z", replacement: "z" },
+
+
+
+	
+
+
 
 
 
@@ -95,13 +429,10 @@
 	{trigger: /!([A-Za-z])/, replacement: "\\mathfrak{[[0]]}$0", options: "mA", description: "Fraktur"},
 	{trigger: /&([A-Za-z])/, replacement: "\\mathscr{[[0]]}$0", options: "mA", description: "Script"},
 	
+
+
+
 	// Greek Letters - Lower Case
-	{trigger: "@a",  replacement: "\\alpha", options: "mA"}, 
-	{trigger: "@b",  replacement: "\\beta", options: "mA"}, 
-	{trigger: "@c",  replacement: "\\chi", options: "mA"}, 
-	{trigger: "@d",  replacement: "\\delta", options: "mA"}, 
-	{trigger: "@e",  replacement: "\\epsilon", options: "mA"}, 
-	{trigger: "@f",  replacement: "\\phi", options: "mA"}, 
 	{trigger: "@g",  replacement: "\\gamma", options: "mA"}, 
 	{trigger: "@h",  replacement: "\\eta", options: "mA"}, 
 	{trigger: "@i",  replacement: "\\iota", options: "mA"}, 
@@ -121,10 +452,8 @@
 	{trigger: "@x",  replacement: "\\xi", options: "mA"}, 
 	{trigger: "@y",  replacement: "\\psi", options: "mA"}, 
 	{trigger: "@z",  replacement: "\\zeta", options: "mA"},
-
+	
 	// Greek Letters - Upper Case
-	{trigger: "@D", replacement: "\\Delta", options: "mA"},
-	{trigger: "@F", replacement: "\\Phi", options: "mA"},
 	{trigger: "@G", replacement: "\\Gamma", options: "mA"},
 	{trigger: "@L", replacement: "\\Lambda", options: "mA"},
 	{trigger: "@P", replacement: "\\Pi", options: "mA"},
@@ -137,8 +466,7 @@
 	{trigger: "@Y", replacement: "\\Psi", options: "mA"},
 
 	// Greek Letters - Lower Case Variants
-	{trigger: "@:e", replacement: "\\varepsilon", options: "mA", description: "Variant epsilon"},
-	{trigger: "@:f", replacement: "\\varphi", options: "mA", description: "Variant phi"},
+	{trigger: ":e", replacement: "\\eth", options: "mA", description: "Eth"},
 	{trigger: "@:k", replacement: "\\varkappa", options: "mA", description: "Variant kappa"},
 	{trigger: "@:p", replacement: "\\varpi", options: "mA", description: "Variant pi"},
 	{trigger: "@:r", replacement: "\\varrho", options: "mA", description: "Variant rho"},
@@ -146,8 +474,6 @@
 	{trigger: "@:t", replacement: "\\vartheta", options: "mA", description: "Variant theta"},
 
 	// Greek Letters - Upper Case Variants
-	{trigger: "@:D", replacement: "\\varDelta", options: "mA"},
-	{trigger: "@:F", replacement: "\\varPhi", options: "mA"},
 	{trigger: "@:G", replacement: "\\varGamma", options: "mA"},
 	{trigger: "@:L", replacement: "\\varLambda", options: "mA"},
 	{trigger: "@:S", replacement: "\\varSigma", options: "mA"},
@@ -158,42 +484,25 @@
 	{trigger: "@:Y", replacement: "\\varPsi", options: "mA"},
 
 	// Hebrew Letters
-	{trigger: ":a", replacement: "\\aleph", options: "mA", description: "Hebrew aleph - cardinal number"},
-	{trigger: ":A", replacement: "\\aleph", options: "mA", description: "Hebrew aleph - cardinal number"},
-	{trigger: ":b", replacement: "\\beth", options: "mA", description: "Hebrew beth - cardinal number"},
-	{trigger: ":B", replacement: "\\beth", options: "mA", description: "Hebrew beth - cardinal number"},
-	{trigger: ":d", replacement: "\\daleth", options: "mA", description: "Hebrew daleth - cardinal number"},
-	{trigger: ":D", replacement: "\\daleth", options: "mA", description: "Hebrew daleth - cardinal number"},
 	{trigger: ":g", replacement: "\\gimel", options: "mA", description: "Hebrew gimel - cardinal number"},
 	{trigger: ":G", replacement: "\\gimel", options: "mA", description: "Hebrew gimel - cardinal number"},
 
 	// Variant Characters - Lower Case
-	// :c
-	{trigger: ":e", replacement: "\\eth", options: "mA", description: "Eth"},
-	// :f
 	{trigger: ":h", replacement: "\\hbar", options: "mA", description: "Reduced Planck constant"},
 	{trigger: "::h", replacement: "\\hslash", options: "mA", description: "Variant reduced Planck constant"},
 	{trigger: ":i", replacement: "\\imath", options: "mA", description: "Dotless i"},
 	{trigger: ":j", replacement: "\\jmath", options: "mA", description: "Dotless j"},
-	// :k
 	{trigger: ":l", replacement: "\\ell", options: "mA", description: "Script l"},
 	{trigger: ":m", replacement: "\\mho", options: "mA", description: "Mho"},
 	{trigger: ":n", replacement: "\\nabla", options: "mA", description: "Nabla"},
 	{trigger: ":o", replacement: "\\partial", options: "mA", description: "Partial derivative"},
-	// :p
 	{trigger: ":q", replacement: "\\digamma", options: "mA", description: "Digamma"},
-	// :r, :s, :t, :u, :v
 	{trigger: ":w", replacement: "\\wp", options: "mA", description: "Weierstrass p"},
-	// :x, :y, :z
 
 	// Variant Characters - Upper Case
-	// :C, :E, :F, :H
 	{trigger: ":I", replacement: "\\Im", options: "mA", description: "Imaginary part"},
-	// :J, :K, :L, :M, :N, :O
 	{trigger: ":P", replacement: "\\varPi", options: "mA"},
-	// :Q
 	{trigger: ":R", replacement: "\\Re", options: "mA", description: "Real part"},
-	// :S, :T, :U, :V, :W, :X, :Y, :Z
 
 
 
@@ -228,6 +537,10 @@
 	{trigger: "\\mathfrak", replacement: "\\mathfrak{$0}$1", options: "mA", description: "Fraktur Symbols"},
 	{trigger: "\\mathscr", replacement: "\\mathscr{$0}$1", options: "mA", description: "Script Symbols"},
 	{trigger: "\\bold", replacement: "\\boldsymbol{$0}$1", options: "mA", description: "Boldface Math (Extended)"},
+
+
+
+	
 
 
 	// **************************************************

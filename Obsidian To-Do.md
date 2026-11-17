@@ -26,4 +26,9 @@ Latex Suite (settings & snippets)
 - [ ] Research how to add the functionality of `char + DOWN` goes to the Greek letter, then an alternate character, and then back to char.
 
 
+$$\begin{align}
 
+
+
+
+\end{align}$$
