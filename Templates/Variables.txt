@@ -3,4 +3,5 @@ export default {
     "${MATH_ENVIRONMENTS}": "(?:pmatrix|cases|align|gather|bmatrix|Bmatrix|vmatrix|Vmatrix|array|matrix)",
 
 	"${GREEK_LATEX}": "(?:\\alpha|\\beta|\\chi|\\delta|\\epsilon|\\phi|\\gamma|\\eta|\\iota|\\iota|\\kappa|\\lambda|\\mu|\\nu|\\omicron|\\pi|\\theta|\\rho|\\sigma|\\tau|\\upsilon|\\omega|\\xi|\\psi|\\zeta|\\Delta|\\Phi|\\Gamma|\\Lambda|\\Pi|\\Theta|\\Sigma|\\Theta|\\Upsilon|\\Omega|\\Xi|\\Psi|\\varepsilon|\\varphi|\\varkappa|\\varpi|\\varrho|\\varsigma|\\vartheta|\\varDelta|\\varPhi|\\varGamma|\\varLambda|\\varSigma|\\varTheta|\\varUpsilon|\\varOmega|\\varXi|\\varPsi)",
+    "${BOLDABLE_SYMBOL}": "(?:${GREEK_LATEX}|\\aleph)",
 }

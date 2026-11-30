@@ -294,3 +294,12 @@ $$\begin{align}
 \end{align}$$
 
 
+
+
+
+I wonder if the same way that the change in space with respect to proper time is a velocity, and that motion is along geodesics in curved spacetime, I wonder if there's an analogous understanding that a change in momentum in proper time is an acceleration (force), and that acceleration is along geodesics in curved frequency space. I.e. we have the two simple cases of |v|>0 but a=0, as well as |v|=0 but |a|>0, then perhaps a true model of motion is the relationship between the two curved manifolds simultaneously occurring
+
+It would also mean that accelerations should have a maximum value akin to how velocity has a maximum value too. The idea basically is that spacetime curvature leading to an acceleration is fictious, but that physical acceleration might actually be a result of a momentum curvature and thus could be discernable from an inertial frame by this geometry.
+
+If an acceleration in spacetime due to gravity is fictitious, and that the only stresses are tidal forces, then perhaps there's something similar in momentum space. Maybe the velocity has a similar characteristic. Interestingly if we care about forces/acceleration, we're doing $dP/d\tau$, compared to velocity $dX/d\tau$, but that would also mean we might have the analogous $dP/d\omega\simeq E$ and $dX/d\omega$ being some other variable. This would mean that Velocity and Acceleration are related similar to how Mass and some other parameter do.
+

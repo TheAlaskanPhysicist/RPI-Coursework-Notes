@@ -239,58 +239,56 @@
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "L", replacement: "\\Lambda" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Lambda", replacement: "\\varLambda" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varLambda", replacement: "l" },
-    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "l", replacement: "\\varLambda" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "l", replacement: "\\varLambda" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varLambda", replacement: "\\Lambda" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Lambda", replacement: "L" },
-    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "L", replacement: "\\ell" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "L", replacement: "\\ell" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\ell", replacement: "\\lambda" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\lambda", replacement: "l" },
 
-    // M
+    // M (TODO: Move MHO to O or W Category)
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "m", replacement: "\\mu" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\mu", replacement: "M" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "M", replacement: "\\mho" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\mho", replacement: "m" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "m", replacement: "\\mho" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\mho", replacement: "M" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "M", replacement: "\\mu" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\mu", replacement: "m" },
-    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "m", replacement: "\\mho" },
 
-    // N
+    // N (TODO: Move Nabla to D Category)
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "n", replacement: "\\nu" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\nu", replacement: "N" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "N", replacement: "\\nabla" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\nabla", replacement: "n" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "n", replacement: "\\nabla" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\nabla", replacement: "N" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "N", replacement: "\\nu" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\nu", replacement: "n" },
-    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "n", replacement: "\\nabla" },
 
     // O
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "o", replacement: "\\omicron" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\omicron", replacement: "O" },
-    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "O", replacement: "\\partial" },
-    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\partial", replacement: "O" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "O", replacement: "o" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "o", replacement: "O" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "O", replacement: "\\omicron" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\omicron", replacement: "o" },
-    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "o", replacement: "\\partial" },
-    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\partial", replacement: "o" },
 
-    // P
+    // P (TODO: Add Product)
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "p", replacement: "\\pi" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\pi", replacement: "\\varpi" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varpi", replacement: "P" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "P", replacement: "\\Pi" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Pi", replacement: "\\varPi" },
+    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varPi", replacement: "p" },
+    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "p", replacement: "\\varPi" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varPi", replacement: "\\Pi" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\Pi", replacement: "P" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "P", replacement: "\\varpi" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\varpi", replacement: "\\pi" },
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 5, trigger: "\\pi", replacement: "p" },
-    { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "p", replacement: "\\varPi" },
-    { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varPi", replacement: "p" },
 
-    // Q
+    // Q (TODO Move Theta to T)
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "q", replacement: "\\theta" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\theta", replacement: "\\vartheta" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\vartheta", replacement: "Q" },
@@ -318,7 +316,7 @@
     { triggerKey: "Ctrl-ArrowUp", options: "m", priority: 1, trigger: "r", replacement: "\\Re" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\Re", replacement: "r" },
 
-    // S
+    // S (TODO: Add summation)
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 1, trigger: "s", replacement: "\\sigma" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\sigma", replacement: "\\varsigma" },
     { triggerKey: "Ctrl-ArrowDown", options: "m", priority: 5, trigger: "\\varsigma", replacement: "S" },
