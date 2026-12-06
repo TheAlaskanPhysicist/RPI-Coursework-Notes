@@ -4,22 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "be0f838c417520ed",
+        "id": "57ad77fedeb14745",
         "type": "tabs",
         "children": [
           {
-            "id": "e3eda81c1050b3de",
+            "id": "57e09c20e0c26322",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Fall 2026/Quantum Mechanics III/Homework/Homework 4.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Homework 4"
+              "title": "New tab"
             }
           }
         ]
@@ -84,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 321.1988067626953,
-    "collapsed": true
+    "width": 321.1988067626953
   },
   "right": {
     "id": "bff839f3f213c24d",
@@ -185,11 +179,15 @@
       "command-palette:Open command palette": true
     }
   },
-  "active": "e3eda81c1050b3de",
+  "active": "57e09c20e0c26322",
   "lastOpenFiles": [
-    "Fall 2026/Quantum Mechanics III/Homework/Homework 1.md",
-    "Fall 2026/Quantum Mechanics III/Homework/Homework 2.md",
+    "Research/Presentations/Untitled.md",
+    "Research/Presentations",
+    "Fall 2026/Quantum Mechanics III/Homework/Homework 3.md",
     "Fall 2026/Quantum Mechanics III/Homework/Homework 4.md",
+    "Fall 2026/Quantum Mechanics III/Homework/Template.md",
+    "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 2 Grading.md",
+    "Obsidian To-Do.md",
     "Scratchpad.md",
     "Research/Theoretical Physics/Energy-Momentum Coordinate Basis/Avenues to Explore.md",
     "Research/Professional/Meetings/Madigan Meeting 11-18-2026.md",
@@ -207,7 +205,6 @@
     "Fall 2026/Intro to Quantum Mechanics/Homework/attachments/Pasted image 20261108180250.png",
     "Fall 2026/Intro to Quantum Mechanics/Homework/attachments",
     "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 5 Grading.md",
-    "Obsidian To-Do.md",
     "obsidian-quick-accent/main.js",
     "obsidian-quick-accent/node_modules/w3c-keyname/package.json",
     "obsidian-quick-accent/node_modules/w3c-keyname/index.js",
@@ -217,7 +214,6 @@
     "obsidian-quick-accent/node_modules/w3c-keyname/index.d.cts",
     "obsidian-quick-accent/node_modules/w3c-keyname/index.cjs",
     "obsidian-quick-accent/node_modules/w3c-keyname",
-    "obsidian-quick-accent/node_modules/typescript/lib/it/diagnosticMessages.generated.json",
     "obsidian-quick-accent/node_modules/typescript/SECURITY.md",
     "obsidian-quick-accent/node_modules/typescript/README.md",
     "obsidian-quick-accent/node_modules/moment/README.md",
@@ -226,9 +222,6 @@
     "obsidian-quick-accent/node_modules/esbuild/LICENSE.md",
     "obsidian-quick-accent/node_modules/crelt/README.md",
     "obsidian-quick-accent/node_modules/@types/tern/README.md",
-    "obsidian-quick-accent/node_modules/@types/estree/README.md",
-    "obsidian-quick-accent/node_modules/@types/codemirror/README.md",
-    "obsidian-quick-accent/node_modules/@marijn/find-cluster-break/README.md",
     "Untitled.canvas"
   ]
 }
