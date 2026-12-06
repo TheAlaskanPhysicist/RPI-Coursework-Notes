@@ -1,0 +1,4 @@
+**Author:** Stanley Goodwin
+**Date:** December 12th, 2026
+
+---
