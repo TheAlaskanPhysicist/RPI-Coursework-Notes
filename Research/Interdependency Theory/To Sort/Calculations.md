@@ -1,9 +1,27 @@
 
 
+
+
+
+
 Suppose we have an initial statevector $\ket{\psi(0)}$ and a time-independent Hamiltonian:
 $$\begin{align}
 \ket{\psi(t)}&=e^{-i\hat{H}t/\hbar}\ket{\psi(0)}
 \end{align}$$
+We can diagonalize the Hamiltonian by representing in the energy basis:
+$$\begin{align}
+\ket{\psi(t)}&=\sum_{n}\ket{\phi_n}\bra{\phi_n}e^{-i\hat{H}t/\hbar}\ket{\psi(0)}\\
+&=\sum_{n}e^{-iE_nt/\hbar}\left<\phi_n\middle|\psi(0)\right>\ket{\phi_n}\\
+\end{align}$$
+We can calculate the average magnetization of this state as
+$$\begin{align}
+\left\langle M^i\right\rangle&=\sum_{n,m}c_m^*c_ne^{-i(E_n-E_m)t/\hbar}\bra{\phi_m}M^i\ket{\phi_n}
+\end{align}$$
+
+
+
+
+
 We can write this statevector as a linear combination of the energy eigenvectors:
 $$\begin{align}
 \ket{\psi(t)}&=\sum_{n}c_ne^{-iE_nt/\hbar}\ket{\phi_n}
