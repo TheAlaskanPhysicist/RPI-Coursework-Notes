@@ -5,39 +5,26 @@
 ## Problem 4.2 | Question 1
 > Consider the following Lagrangian, involving two real scalar fields $\Phi$ and $\phi$ :$$\mathcal{L}=\frac{1}{2}(\partial_\mu\Phi)^2-\frac{1}{2}M^2\Phi^2+\frac{1}{2}(\partial_\mu\phi)^2-\frac{1}{2}m^2\phi^2-\mu\Phi\phi\phi$$The last term is an interaction that allows a $\Phi$ particle to decay into two $\phi$'s, provided that $M>2m$. Assuming that this condition is met, calculate the lifetime of the $\Phi$ to lowest order in $\mu$.
 
-
-
-
-
-
-
-
 ---
 ## Problem 4.4 | Question 2
 > The cross section for scattering of an electron by the Coulomb field of a nucleus can be computed, to lowest order, without quantizing the electromagnetic field. Instead, treat the field as a given, classical potential $A_\mu(x)$. The interaction Hamiltonian is$$H_I=\int d^3x\ e\ \bar\psi\gamma^\mu\psi\ A_\mu$$where $\psi(x)$ is the usual quantized Dirac field.
 
-
-
+---
 ### Question 2.A
 > Show that the $T$-matrix element for electron scattering off a localized classical potential is, to lowest order,$$\bra{p'}iT\ket{p}=-ie\bar{u}(p')\gamma^\mu u(p)\cdot\tilde{A}_\mu(p'-p),$$where $\tilde{A}_\mu(q)$ is the four-dimensional Fourier transform of $A_\mu(x)$.
 
 
-
+<div style="page-break-before: always;"></div>*PDF next page*
 
 ### Question 2.B
 > If $A_\mu(x)$ is time independent, its Fourier transform contains a delta function of energy. It is then natural to define$$\bra{p'}iT\ket{p}\equiv i\mathcal{M}\cdot(2\pi)\delta(E_f-E_i),$$where $E_i$ and $E_f$ are the initial and final energies of the particle, and to adopt a new Feynman rule for computing $\mathcal{M}$: INSERT DIAGRAM HERE where $\tilde{A}_\mu(\vec{q})$ is the three-dimensional Fourier transform of $A_\mu(x)$. Given this definition of $\mathcal{M}$, show that the cross section for scattering off a time-independent, localized potential is$$d\sigma=\frac{1}{v_i}\dfrac{1}{2E_i}\dfrac{d^3p_f}{(2\pi)^3}\frac{1}{2E_f}\left|\mathcal{M}(p_i\to p_f)\right|^2(2\pi)\delta(E_f-E_i),$$where $v_i$ is the particle's initial velocity. This formula is a natural modification of $(4.79)$. Integrate over $|p_f|$ to find a simple expression for $d\sigma/d\Omega$.
 
-
-
-
+---
 ### Question 2.C
 > Specialize to the case of electron scattering from a Coulomb potential $(A^0=Ze/4\pi r$. Working in the nonrelativistic limit, derive the Rutherford formula,$$\frac{d\sigma}{d\Omega}=\dfrac{\alpha^2Z^2}{4m^2v^4\sin^4(\theta/2)}$$(With a few calculational tricks from Section 5.1, you will have no difficulty evaluating the general cross section in the relativistic case; see Problem 5.1.)
 
+<div style="page-break-before: always;"></div>*PDF next page*
 
-
-
-
----
 ## Question 3
 > For the linear sigma model of nucleon-pion interactions, we can write the Lagrangian as$$\mathcal{L}=i\bar{N}\gamma^\mu\partial_\mu N-m_N\bar{N}N+\frac{1}{2}\partial_\mu\pi^a\partial^\mu\pi^a-\frac{1}{2}m_\pi^2\pi^a\pi^a-g_5\pi^a\bar{N}\gamma_5\tau^aN$$where $a=1,2,3$ with $\tau^a$ isospin Pauli matrices and $N=\begin{bmatrix}p\\n\end{bmatrix}$ is an isospinor comprised of the proton and neutron, each of which is a Dirac fermion. We take the isospin limit where $m_p=m_n=m_N$ and $m_a=m_\pi$ for $a=1,2,3$. Also note that$$\begin{align}\pi^0&=\pi^3&\pi^\pm&=\dfrac{1}{\sqrt{2}}\left(\pi^1\pm i\pi^2\right)\end{align}$$From this, compute$$p+\pi^-\to n+\pi^0$$at leading order as a function of the CM energy $E_\text{cm}$ and scattering angle $\theta$.
 
@@ -60,6 +47,9 @@ $$\begin{align}
 \end{bmatrix}=
 \begin{bmatrix}\pi^0&\sqrt{2}\pi^-\\\sqrt{2}\pi^+&-\pi^0\end{bmatrix}
 \end{align}$$
+
+<div style="page-break-before: always;"></div>*PDF next page*
+
 Therefore the interaction Lagrangian, also substituting the nucleon isospinor, is
 $$\begin{align}
 \mathcal{L}_\text{int}&=-g_5\pi^a\bar{N}\gamma_5\tau^aN\\
@@ -89,6 +79,9 @@ There might be a way to simplify the $\gamma_5$, but I don't know off the top of
 $$\begin{align}
 \Aboxed{\mathcal{M}_s&=-\sqrt2g_5^2\cdot\bar{n}(p_2)\frac{(\not\!p_1+\not\!k_1)-m_N}{(p_1+k_1)^2-m_N^2+i\epsilon}p(p_1)}
 \end{align}$$
+
+<div style="page-break-before: always;"></div>*PDF next page*
+
 I know that $(\gamma^5)=1$ but I guess $\gamma^5\!\not\!q\gamma^5=-\!\not\!q$ as well. The u-channel solution is similar, but just using $q=p_1-k_2$ instead, and so
 $$\begin{align}
 \Aboxed{\mathcal{M}_u&=-\sqrt2g_5^2\cdot\bar{n}(p_2)\frac{(\not\!p_1-\not\!k_2)-m_N}{(p_1-k_2)^2-m_N^2+i\epsilon}p(p_1)}
@@ -148,7 +141,8 @@ $$\begin{align}
 \end{align}$$
 As for the functions for $E_N, E_\pi, P$, they are expressed in terms of the rest of the system and the masses/energies, but I haven't calculated them. Once you do, the function is written entirely in terms of $E_\text{cm}$, the masses, and the angle $\theta$.
 
----
+<div style="page-break-before: always;"></div>*PDF next page*
+
 ## Question 4
 > Write an expression for the amplitude of Compton scattering $\gamma+e^-\to\gamma+e^-$ in the CM frame at leading order.
 
@@ -175,6 +169,9 @@ The total transition amplitude is then just
 $$\begin{align}
 \Aboxed{\mathcal{M}&=-e^2\bar\Psi_\text{out}(p_2)\gamma^\nu\left(\frac{\not\!p_1+\not\!k_1+m_e}{(p_1+k_1)^2-m_e^2}+\frac{\not\!p_1-\not\!k_2+m_e}{(p_1-k_2)^2-m_e^2}\right)\gamma^\mu\Psi_\text{in}(p_1)\epsilon_{1\mu}\epsilon_{2\nu}^*}
 \end{align}$$
+
+<div style="page-break-before: always;"></div>*PDF next page*
+
 In the center of mass frame, we let
 $$\begin{align}
 p_1&=\begin{bmatrix}
@@ -206,6 +203,8 @@ $$\begin{align}
 ## Question 5
 > Derive the Feynman rules for the nonlinear sigma model that we studied in the previous homeworks. Only include the leading order vertices and work in momentum space. To do this, we define the Lagrangian with a coupling constant:$$\mathcal{L}=\frac{1}{2g}\partial_\mu\phi\cdot\partial^\mu\phi.$$Then after we have solved the constraint $\phi\cdot\phi=1$ by re-expressing in terms of the $N-1$ pion fields, we scale out a power of $g$,$$\pi\to\sqrt{g}\ \pi.$$You will then see that the kinetic term of the pion field is canonical and interactions, which contain derivatives of the pion fields, but are not quadratic, come with powers of the coupling constant $g$.
 
+<div style="page-break-before: always;"></div>*PDF next page*
+
 From previous, we already know that the Lagrangian density for this system is
 $$\begin{align}
 \mathcal{L}&=\frac{1}{2g}\left(\partial_\mu\pi\cdot\partial^\mu\pi+\dfrac{(\pi\cdot\partial_\mu\pi)(\pi\cdot\partial^\mu\pi)}{1-\pi\cdot\pi}\right)
@@ -225,6 +224,9 @@ For the free part of the Lagrangian,
 $$\begin{align}
 \mathcal{L}'_\text{free}&=\frac{1}{2}\partial_\mu\pi^a\cdot\partial^\mu\pi^a
 \end{align}$$
+
+<div style="page-break-before: always;"></div>*PDF next page*
+
 We use the Fourier transform to write the action as
 $$\begin{align}
 S_\text{free}&=\int d^4x\\

@@ -16,6 +16,9 @@ The derivative transforms with the vector form of the Lorentz transformation
 $$\begin{align}
 \partial_\mu\to\partial_\mu'&=\Lambda_\mu^\nu\partial_\nu
 \end{align}$$
+
+<div style="page-break-before: always;"></div>*PDF next page*
+
 Substituting into the equation given,
 $$\begin{align}
 i\bar\sigma^\mu\partial_\mu'\chi'-im\sigma^2\chi'^*&=i\bar\sigma^\mu\Lambda_\mu^\nu\partial_\nu S_L\chi-im\sigma^2S_L^*\chi^*\\
@@ -42,10 +45,12 @@ g^{\mu\nu}\partial_\mu\partial_\nu\chi&=-m^2\chi\\
 \Aboxed{\left(\partial_\mu\partial^\mu\chi+m^2\right)&=0}
 \end{align}$$
 
----
+<div style="page-break-before: always;"></div>*PDF next page*
 
 ### Question 1.B
 > Does the Majorana equation follow from a Lagrangian? The mass term would seem to be the variation of $(\sigma^2)_{ab}\chi_a^*\chi_b^*$; however, since $\sigma^2$ is antisymmetric, this expression would vanish if $\chi(x)$ were an ordinary c-number field. When we go to quantum field theory, we know that $\chi(x)$ will become an anticommuting quantum field. Therefore, it makes sense to develop its classical theory by considering $\chi(x)$ as a classical anticommuting field, that is, as a field that takes as values *Grassmann numbers* which satisfy$$\begin{align}\alpha\beta&=-\beta\alpha&\text{for any }\alpha,\beta.\end{align}$$Note that this relation implies that $\alpha^2=0$. A Grassmann field $\xi(x)$ can be expanded in a basis of functions as$$\xi(x)=\sum_n\alpha_n\phi_n(x),$$where the $\phi_n(x)$ are orthogonal c-number functions and the $\alpha_n$ are a set of independent Grassmann numbers. Define the complex conjugate of a problem of Grassmann numbers to reverse the order:$$(\alpha\beta)^*\equiv\beta^*\alpha^*=-\alpha^*\beta^*.$$This rule imitates the Hermitian conjugate of quantum fields. Show that the classical action,$$S=\int d^4x\left[\chi^\dagger i\bar\sigma\cdot\partial\chi+\frac{im}{2}\left(\chi^T\sigma^2\chi-\chi^\dagger\sigma^2\chi^*\right)\right],$$(where $\chi^\dagger=(\chi^*)^T$) is real ($S^*=S$), and that varying $S$ with respect to $\chi$ and $\chi^*$ yields the Majorana equation.
+
+<div style="page-break-before: always;"></div>*PDF next page*
 
 Starting with the first term of the action
 $$\begin{align}
@@ -76,6 +81,9 @@ The second term is also real, thus the action must also be real
 $$\begin{align}
 \Aboxed{S^*&=S}
 \end{align}$$
+
+<div style="page-break-before: always;"></div>*PDF next page*
+
 We can then vary the action in $\chi^*$ as
 $$\begin{align}
 \delta_{\chi^*}S
@@ -101,34 +109,15 @@ $$\begin{align}
 ### Question 1.C
 > Let us write a 4-component Dirac field as$$\psi(x)=\begin{bmatrix}{}\psi_L\\\psi_R\end{bmatrix},$$and recall that the lower components of $\psi$ transform in a way equivalent by a unitary transformation to the complex conjugate of the representation $\psi_L$. In this way, we can rewrite the 4-component Dirac field in terms of two 2-component spinors:$$\begin{align}\psi_L(x)&=\chi_1(x), & \psi_R(x)&=i\sigma^2\chi_2^*(x).\end{align}$$Rewrite this Dirac Lagrangian in terms of $\chi_1$ and $\chi_2$ and note the form of the mass term.
 
-
-
-
-
-
-
-
-
+<div style="page-break-before: always;"></div>*PDF next page*
 
 ### Question 1.D
 > Show that the action of [[#Question 1.C|part (c)]] has a global symmetry. Compute the divergences of the currents$$\begin{align}J^\mu&=\chi^\dagger\bar\sigma^\mu\chi,&J^\mu&=\chi_1^\dagger\bar\sigma^\mu\chi_1-\chi_2^\dagger\bar\sigma^\mu\chi_2,\end{align}$$for the theories of parts [[#Question 1.B|(b)]] and [[#Question 1.C|(c)]], respectively, and relate your results to the symmetries of these theories. Construct a theory of $N$ free massive 2-component fermion fields with $O(N)$ symmetry (that is, the symmetry of rotations in an $N$-dimensional space).
 
-
-
-
-
-
-
+---
 
 ### Question 1.E
 > Quantize the Majorana theory of parts [[#Question 1.A|(a)]] and [[#Question 1.B|(b)]]. That is, promote $\chi(x)$ to a quantum field satisfying the canonical anticommutation relation $$\begin{align}\left\{\chi_a(\vec{x}),\chi_b^\dagger(\vec{y})\right\}=\delta_{ab}\delta^{(3)}\left(\vec{x}-\vec{y}\right)\end{align}$$construct a Hermitian Hamiltonian, and find a representation of the canonical commutation relations that diagonalizes the Hamiltonian in terms of a set of creation and annihilation operators. (Hint: Compare $\chi(x)$ to the top two com ponents of the quantized Dirac field.)
-
-
-
-
-
-
-
 
 
 ---
@@ -200,3 +189,4 @@ $$\begin{align}
 ---
 ## Question 4
 > Pick one of your diagrams from [[#Question 3.A|part (a)]] of the previous problem and perform a Fourier transform on each of the external points to recast the mathematical expression in momentum space, I.e.$$\int d^4x_1\ d^4x_2\ d^4x_3\ d^4x_4\ e^{i(p_1\cdot x_1+p_2\cdot x_2+p_3\cdot x_3+p_4\cdot x_4)}\bra{\Omega}T\left\{\psi(x_1)\bar\psi(x_2)\psi(x_3)\bar\psi(x_4)\right\}\ket{\Omega}.$$Simplify the answer as much as possible.
+

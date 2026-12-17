@@ -4,22 +4,30 @@
     "type": "split",
     "children": [
       {
-        "id": "63f9bfd7f159815e",
+        "id": "be0f838c417520ed",
         "type": "tabs",
         "children": [
           {
-            "id": "591b28581d30a5a7",
+            "id": "e3eda81c1050b3de",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
+<<<<<<< Updated upstream
                 "file": "Research/Unsorted Ideas.md",
+=======
+                "file": "Fall 2026/Quantum Mechanics III/Homework/Homework 4.md",
+>>>>>>> Stashed changes
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
+<<<<<<< Updated upstream
               "title": "Unsorted Ideas"
+=======
+              "title": "Homework 4"
+>>>>>>> Stashed changes
             }
           }
         ]
@@ -100,7 +108,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Scratchpad.md",
+                "file": "Fall 2026/Quantum Mechanics III/Homework/Homework 4.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -143,7 +151,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Obsidian To-Do.md",
+                "file": "Fall 2026/Quantum Mechanics III/Homework/Homework 4.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -158,14 +166,14 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 6 Grading.md"
+                "file": "Fall 2026/Quantum Mechanics III/Homework/Homework 4.md"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -184,8 +192,9 @@
       "command-palette:Open command palette": true
     }
   },
-  "active": "591b28581d30a5a7",
+  "active": "e3eda81c1050b3de",
   "lastOpenFiles": [
+<<<<<<< Updated upstream
     "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 11 Grading.md",
     "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 10 Grading.md",
     "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 9 Grading.md",
@@ -213,21 +222,50 @@
     "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 7 Grading.md",
     "Fall 2026/Colloquia/Colloquium 2.md",
     "Research/Presentations",
+=======
+    "Fall 2026/Quantum Mechanics III/Homework/Homework 3.md",
+    "Fall 2026/Quantum Mechanics III/Homework/Homework 1.md",
+    "Fall 2026/Quantum Mechanics III/Homework/Homework 2.md",
+    "Fall 2026/Quantum Mechanics III/Homework/Homework 4.md",
+    "Research/Presentations/Untitled.md",
+    "Research/Presentations",
+    "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 11 Grading.md",
+    "Scratchpad.md",
+    "Research/Theoretical Physics/Energy-Momentum Coordinate Basis/Avenues to Explore.md",
+    "Research/Professional/Meetings/Madigan Meeting 11-18-2026.md",
+    "Research/Professional/Fellowships/External Funding Webinar.md",
+    "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 8 Grading.md",
+    "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 10 Grading.md",
+    "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 9 Grading.md",
+>>>>>>> Stashed changes
     "Fall 2026/Intro to Quantum Mechanics/Homework/attachments/Pasted image 20261117142201.png",
     "Fall 2026/Intro to Quantum Mechanics/Homework/attachments/Pasted image 20261117142149.png",
+    "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 7 Grading.md",
+    "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 6 Grading.md",
     "Fall 2026/Intro to Quantum Mechanics/Homework/attachments/Pasted image 20261108220545.png",
     "Fall 2026/Intro to Quantum Mechanics/Homework/attachments/Pasted image 20261108220025.png",
     "Fall 2026/Intro to Quantum Mechanics/Homework/attachments/Pasted image 20261108220014.png",
     "Fall 2026/Intro to Quantum Mechanics/Homework/attachments/Pasted image 20261108180250.png",
     "Fall 2026/Intro to Quantum Mechanics/Homework/attachments",
+    "Fall 2026/Intro to Quantum Mechanics/Homework/Homework 5 Grading.md",
+    "Obsidian To-Do.md",
     "obsidian-quick-accent/main.js",
     "obsidian-quick-accent/node_modules/w3c-keyname/package.json",
     "obsidian-quick-accent/node_modules/w3c-keyname/index.js",
+    "obsidian-quick-accent/node_modules/w3c-keyname/README.md",
     "obsidian-quick-accent/node_modules/w3c-keyname/LICENSE",
     "obsidian-quick-accent/node_modules/w3c-keyname/index.d.ts",
     "obsidian-quick-accent/node_modules/w3c-keyname/index.d.cts",
     "obsidian-quick-accent/node_modules/w3c-keyname/index.cjs",
     "obsidian-quick-accent/node_modules/w3c-keyname",
+    "obsidian-quick-accent/node_modules/typescript/SECURITY.md",
+    "obsidian-quick-accent/node_modules/typescript/README.md",
+    "obsidian-quick-accent/node_modules/moment/README.md",
+    "obsidian-quick-accent/node_modules/moment/CHANGELOG.md",
+    "obsidian-quick-accent/node_modules/esbuild/README.md",
+    "obsidian-quick-accent/node_modules/esbuild/LICENSE.md",
+    "obsidian-quick-accent/node_modules/crelt/README.md",
+    "obsidian-quick-accent/node_modules/@types/tern/README.md",
     "Untitled.canvas"
   ]
 }
