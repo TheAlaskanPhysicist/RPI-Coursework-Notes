@@ -366,3 +366,23 @@ When you exceed $c$ in Lorentz, you gain an imaginary number.
 - Imaginary numbers are as Pseudo scalars in Clifford algebra. Given that B fields are effectively oriented plane objects, would the system inside a black hole create "magnetic monopoles".
 - If I had a stream where the speed increases as some function and then as the origin speed decreases as the same function, what happens at the critical value where c>=c_vacuum?
 - Do we even need white holes? Can't small systems of this form give us ideas of how spacetime works around black holes as we approach a region of speed exceeding the speed of sound in a medium?
+
+
+
+
+
+
+
+
+
+
+
+
+Fields of states can be considered effectively as a continuous analogue of networks with vertices and edges.
+
+Under high energy densities, the set of all configurations was smaller. As it cooled, it goes through a phase transition where the system reorganizes, increasing the effective information of the system by the expansion of the number of states in the config space.
+
+True Dynamics involves information. If the dynamics is perfectly 1 state -> 1 state, there is some perspective where you can cast it to be non-dynamic. Non-reversible dynamics are what we see as entropy increases.
+
+
+
